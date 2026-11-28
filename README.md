@@ -28,3 +28,9 @@ JOIN Owns as o ON c.ssn = o.ssn
 JOIN Account as a ON o.acc_no = a.acc_no
 GROUP BY c.ssn
 HAVING COUNT(*) > 2;
+
+**Output:**
+
+| ssn | total_accounts | balance_sum |
+| :--- | :--- | :--- |
+| 929385735 | 3 | 22500.00 |
